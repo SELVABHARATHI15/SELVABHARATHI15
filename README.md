@@ -1,21 +1,44 @@
-💫 About Me:
-<br><br>Hi! I'm **selvabharathi**, an enthusiastic **IT student** passionate about solving real-world problems with technology. I specialize in developing intelligent systems and Android applications, with a strong interest in **machine learning**, **computer vision**, and **cybersecurity**. <br><br>🔧 **Current Projects:**<br><br> 🔐 Building a **PII Detection Android App** using **Java**, **OpenCV**, and **Tesseract OCR**.<br> ⚡ Developing an **Expert System for Fault Detection in Smart Grids**.<br> 📧 Creating a **Spam Email Detection Model** using **Weka** and statistical analysis.<br><br>💡 I enjoy turning complex ideas into efficient, user-friendly applications. Whether it's data analysis, system design, or mobile development, I love learning and applying new technologies.<br><br>📚 Always exploring ways to improve and collaborate on impactful open-source projects.<br><br><br><br> 🛠 Tech Stack<br><br>* **Languages:** Java, Python (basics), XML, SQL<br>* **Tools & Libraries:** Android Studio, OpenCV, Tesseract OCR, Weka<br>* **Areas of Interest:** Computer Vision, Machine Learning, Cybersecurity, Expert Systems<br><br><br>
+# Selvabharathi S
 
+**Software Developer · Information Technology Graduate (2026) · Chennai, India**
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/selvabharathi15/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:sselvabharathi1512@gmail.com) 
+I build secure, database-driven applications with Python, Java, Node.js and Oracle APEX. I have completed two software developer internships and focus on writing clean, secure and well-tested code. I am open to opportunities in software development.
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![Apache Tomcat](https://img.shields.io/badge/apache%20tomcat-%23F8DC75.svg?style=for-the-badge&logo=apache-tomcat&logoColor=black) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white) ![Cisco](https://img.shields.io/badge/cisco-%23049fd9.svg?style=for-the-badge&logo=cisco&logoColor=black) ![TOR](https://img.shields.io/badge/tor-%237E4798.svg?style=for-the-badge&logo=tor-project&logoColor=white) ![Raspberry Pi](https://img.shields.io/badge/-Raspberry_Pi-C51A4A?style=for-the-badge&logo=Raspberry-Pi) ![nVIDIA](https://img.shields.io/badge/nVIDIA-%2376B900.svg?style=for-the-badge&logo=nVIDIA&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=SELVABHARATHI15&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=SELVABHARATHI15&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=SELVABHARATHI15&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+[![Portfolio](https://img.shields.io/badge/Portfolio-1F4E9C?style=for-the-badge&logo=githubpages&logoColor=white)](https://selvabharathi15.github.io/Profile/)
+[![Certificates](https://img.shields.io/badge/Certificates-2E7D32?style=for-the-badge)](https://selvabharathi15.github.io/Profile/certificates.html)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/selvabharathi15/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sselvabharathi1512@gmail.com)
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=SELVABHARATHI15&theme=radical&no-frame=false&no-bg=false&margin-w=4)
+## Technical Skills
 
----
-[![](https://visitcount.itsvg.in/api?id=SELVABHARATHI15&icon=0&color=0)](https://visitcount.itsvg.in)
+| Area | Technologies |
+|---|---|
+| Languages | Python, Java, SQL, JavaScript, C |
+| Backend and APIs | Node.js, Express, RESTful APIs, JWT, OAuth (client credentials) |
+| Frontend | React, HTML, CSS |
+| Databases | Oracle APEX / ORDS, SQL, MongoDB |
+| Security | Argon2id password hashing, role-based access control |
+| Tools | Git, GitHub, Postman, Microsoft Excel, VS Code, Cisco Packet Tracer |
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## Projects
+
+**Student ERP** · React, Express, Oracle APEX / ORDS<br>
+A role-based student management system for admins, staff and students, covering attendance, marks, timetables, announcements and online tests.
+
+**PII Detection and Blurring System** · Python, OpenCV, Tesseract OCR<br>
+Reads text from images, detects personal information such as email addresses, phone numbers and card numbers, and blurs those regions.
+
+**E-Commerce Application** · Node.js, Express, JWT<br>
+RESTful APIs with JWT authentication for product listings, cart and order handling, tested and documented in Postman.
+
+## Experience
+
+- **Software Developer Intern, Career Solution:** designed data models and database-backed REST APIs for e-commerce and online learning apps.
+- **Software Developer Intern, CodSoft (Oct – Nov 2025):** developed an e-commerce platform with backend service logic and persistent data storage.
+
+## Education
+
+**B.E. / B.Tech, Information Technology** (2022 – 2026)<br>
+Edayathangudy G.S. Pillay Engineering College, Nagapattinam
+
+![Profile views](https://visitcount.itsvg.in/api?id=SELVABHARATHI15&icon=0&color=0)
