@@ -20,16 +20,32 @@ I build secure, database-driven applications with Python, Java, Node.js and Orac
 | Security | Argon2id password hashing, role-based access control |
 | Tools | Git, GitHub, Postman, Microsoft Excel, VS Code, Cisco Packet Tracer |
 
-## Projects
+## Featured Projects
 
-**Student ERP** · React, Express, Oracle APEX / ORDS<br>
+**[Student ERP](https://github.com/SELVABHARATHI15/Students_ERP)** · React, Express, Oracle APEX / ORDS<br>
 A role-based student management system for admins, staff and students, covering attendance, marks, timetables, announcements and online tests.
 
-**PII Detection and Blurring System** · Python, OpenCV, Tesseract OCR<br>
-Reads text from images, detects personal information such as email addresses, phone numbers and card numbers, and blurs those regions.
+**[PII Web](https://github.com/SELVABHARATHI15/pii-web)** · Python, Flask, OpenCV, Tesseract OCR · [Live demo](https://pii-web-ten.vercel.app)<br>
+Finds personal details, faces and QR codes in images and blurs those regions. Uploads are processed in memory and are not stored.
 
-**E-Commerce Application** · Node.js, Express, JWT<br>
-RESTful APIs with JWT authentication for product listings, cart and order handling, tested and documented in Postman.
+**[Online Learning Platform](https://github.com/SELVABHARATHI15/online-learning)** · MongoDB, Express, React, Node.js<br>
+Courses, lessons, enrollment and progress tracking, with separate student and instructor roles and JWT authentication.
+
+**[E-Commerce Application](https://github.com/SELVABHARATHI15/ecommerce_app)** · Node.js, Express, MongoDB, JWT<br>
+Product, cart and order management with admin and customer dashboards.
+
+**[MedGuardian](https://github.com/SELVABHARATHI15/MedGuardian)** · Flask, React, scikit-learn<br>
+Predicts possible diseases from selected symptoms and suggests the type of specialist to see.
+
+## More Work
+
+| Repository | What it is |
+|---|---|
+| [TODO](https://github.com/SELVABHARATHI15/TODO) | Full-stack to-do app with React, Express and MongoDB |
+| [pii](https://github.com/SELVABHARATHI15/pii) | Android app in Java for the image PII project |
+| [Python and ML Basics](https://github.com/SELVABHARATHI15/Python_and_ML_Basics) | Python, NumPy, Pandas, Matplotlib and scikit-learn practice · [Live page](https://selvabharathi15.github.io/Python_and_ML_Basics/) |
+| [Java Programs](https://github.com/SELVABHARATHI15/java_program_files_sb) | Core Java, searching and sorting exercises |
+| [CodSoft Projects](https://github.com/SELVABHARATHI15/CodSofts_Projects_SelvaBharathi) | Internship tasks: portfolio, landing page and calculator |
 
 ## Experience
 
@@ -40,3 +56,11 @@ RESTful APIs with JWT authentication for product listings, cart and order handli
 
 **B.E. / B.Tech, Information Technology** (2022 – 2026)<br>
 Edayathangudy G.S. Pillay Engineering College, Nagapattinam
+
+
+## Live Pages
+
+- **Portfolio:** https://selvabharathi15.github.io/Profile/
+- **Certificates:** https://selvabharathi15.github.io/Profile/certificates.html
+- **Python Basics Lab:** https://selvabharathi15.github.io/Python_and_ML_Basics/
+- **PII Web demo:** https://pii-web-ten.vercel.app
