@@ -40,5 +40,3 @@ RESTful APIs with JWT authentication for product listings, cart and order handli
 
 **B.E. / B.Tech, Information Technology** (2022 – 2026)<br>
 Edayathangudy G.S. Pillay Engineering College, Nagapattinam
-
-![Profile views](https://visitcount.itsvg.in/api?id=SELVABHARATHI15&icon=0&color=0)
